@@ -2,7 +2,7 @@
   "last_activity_id": "20373017612",
   "last_telegram_update_id": 3338369,
   "last_weekly_summary_date": "2026-09-27",
-  "last_morning_checkin_date": "2026-11-26",
+  "last_morning_checkin_date": "2026-12-06",
   "shoe_alerts_sent": [],
   "coach_notes": [
     {
@@ -588,6 +588,11 @@
       "date": "2026-12-05",
       "hrv": null,
       "rhr": 53.0
+    },
+    {
+      "date": "2026-12-06",
+      "hrv": null,
+      "rhr": 47.0
     }
   ]
 }
