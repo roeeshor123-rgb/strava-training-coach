@@ -2,7 +2,7 @@
   "last_activity_id": "20373017612",
   "last_telegram_update_id": 3338369,
   "last_weekly_summary_date": "2026-09-27",
-  "last_morning_checkin_date": "2026-12-13",
+  "last_morning_checkin_date": "2026-12-29",
   "shoe_alerts_sent": [],
   "coach_notes": [
     {
@@ -179,16 +179,11 @@
     }
   ],
   "pmc": {
-    "date": "2026-12-28",
-    "ctl": 11.5,
-    "atl": 1.1
+    "date": "2026-12-29",
+    "ctl": 11.2,
+    "atl": 0.9
   },
   "wellness_history": [
-    {
-      "date": "2026-09-30",
-      "hrv": 51,
-      "rhr": 49.0
-    },
     {
       "date": "2026-10-01",
       "hrv": null,
@@ -633,6 +628,11 @@
       "date": "2026-12-28",
       "hrv": null,
       "rhr": 50.0
+    },
+    {
+      "date": "2026-12-29",
+      "hrv": null,
+      "rhr": 54.0
     }
   ]
 }
